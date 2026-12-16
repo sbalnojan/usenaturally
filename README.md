@@ -1,8 +1,16 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Naturally, the Work Launcher for Mac" width="720">
+</p>
+
 # Naturally
 
 **The Work Launcher for Mac.** Less searching. Less switching. More working.
 
 Press ⌥ Space, say what you want, press Enter.
+
+<p align="center">
+  <img src="assets/naturally-demo.gif" alt="Typing chrome, then google, then gmail, then lock in Naturally" width="640">
+</p>
 
 - **Apps:** type a name, a few letters or initials.
 - **Files and folders:** type part of the name. No prefix, no mode.
