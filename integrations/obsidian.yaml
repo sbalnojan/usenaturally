@@ -1,0 +1,43 @@
+id: obsidian
+tool: Obsidian
+apps: [Obsidian]
+after_space: a note, a search, or “daily”
+actions:
+  - id: daily
+    does: Open today's note
+    title: Daily note
+    enter: Open today’s daily note in Obsidian
+    type: [Daily note, Today’s note, Todays note, Tagesnotiz]
+    example: "`daily note`, or `obsidian`, space, `daily`"
+    link: "obsidian://daily?vault={vault}"
+    needs: Obsidian's Daily notes plugin switched on
+    creates: true
+    symbol: calendar
+    status: next
+  - id: note
+    does: Go to a note by name
+    title: "{title}"
+    enter: Open your note “{title}” in Obsidian
+    example: "`obsidian`, space, part of a note's name"
+    link: "obsidian://open?path={path}"
+    symbol: doc.text
+    status: next
+  - id: search
+    does: Search inside your notes
+    title: Search Obsidian for “{text}”
+    enter: Search your notes for “{text}” in Obsidian
+    example: "`obsidian`, space, any words, then ↓ to Search"
+    link: "obsidian://search?vault={vault}&query={text}"
+    last: true
+    symbol: magnifyingglass
+    status: next
+  - id: new
+    does: Create a note
+    title: New note “{text}”
+    enter: Create the note “{text}” in Obsidian
+    example: "`obsidian`, space, a new name, then ↓ to New note"
+    link: "obsidian://new?vault={vault}&name={text}"
+    creates: true
+    last: true
+    symbol: square.and.pencil
+    status: next
