@@ -14,9 +14,12 @@ Press ⌥ Space, say what you want, press Enter.
 
 - **Apps:** type a name, a few letters or initials.
 - **Files and folders:** type part of the name. No prefix, no mode.
-- **Keep going:** press space after Chrome, ChatGPT or Claude and keep typing to open a site in a new tab or start a chat with your question.
+- **Websites:** type a site's name. If it is already open, Naturally switches to that tab.
+- **Keep going:** press space after Chrome, ChatGPT or Claude and keep typing to open a site in a new tab, start a chat with your question, or jump into a chat or project by name.
 - **Lock:** type `lock`.
-- It learns what you mean. If `c` is Chrome for you, `c` stays Chrome.
+- It learns what you mean. If `c` is Chrome for you, `c` stays Chrome. If you use Teams in the browser, `teams` opens it there.
+
+See everything it does, and what it reads on your Mac, in [What Naturally can do](docs/what-naturally-can-do.md).
 
 ## Status
 
@@ -30,7 +33,7 @@ Builds are published under [Releases](../../releases). Requires macOS 13 or late
 2. Open it. Naturally lives in the menu bar; quit it from there.
 3. Press ⌥ Space. If another app already uses that shortcut (Alfred and the ChatGPT app do by default), change it there or open Naturally from its menu bar icon.
 
-The first time it looks for your files, macOS asks for access to Documents, Downloads and Desktop. Naturally reads file and folder names only, never file contents, and nothing leaves your Mac.
+The first time it looks for your files, macOS asks for access to Documents, Downloads and Desktop. Naturally reads file and folder names only, never file contents. Nothing leaves your Mac unless you choose to send feedback, and you see exactly what is sent first.
 
 ## Feedback
 
