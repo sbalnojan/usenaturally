@@ -1,0 +1,39 @@
+id: browser
+tool: Browsers
+apps: [Google Chrome, Safari, Arc, Firefox, Brave Browser, Microsoft Edge]
+after_space: a site or a search
+built_in: true
+actions:
+  - id: site
+    does: Go to a website
+    example: "`chrome`, space, `notion` or `youtube.com/feed`"
+    enter: Opens the site in a new tab. In Chrome, a site that is already open comes forward instead
+    status: shipped
+  - id: search
+    does: Search the web
+    example: "`chrome`, space, any words"
+    enter: Searches Google for those words in a new tab
+    status: shipped
+  - id: new-tab
+    does: Open a new tab
+    example: "`chrome`, space, Enter"
+    enter: Opens an empty new tab
+    status: shipped
+  - id: new-window
+    does: Open in a new window
+    example: "`chrome`, space, a site, then ↓"
+    enter: Opens the site or the search in a new window
+    needs: Chrome, Brave, Edge or Firefox
+    status: shipped
+  - id: site-by-name
+    does: Go to a website by its name
+    example: "`gmail`, `linkedin`, or a site you visit a lot"
+    enter: Brings its open tab forward, or opens a new tab
+    needs: For sites you visit a lot, the browser history of Chrome, Edge, Brave, Arc or Vivaldi
+    status: shipped
+  - id: app-or-website
+    does: Open a tool where you use it
+    example: "`teams`, when Teams is installed but you use it in the browser"
+    enter: Offers the website first when you do that work on the web
+    needs: The browser history of Chrome, Edge, Brave, Arc or Vivaldi
+    status: shipped

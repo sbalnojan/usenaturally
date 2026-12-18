@@ -1,0 +1,28 @@
+id: chatgpt
+tool: ChatGPT
+apps: [ChatGPT]
+after_space: a chat, a project, or a question
+built_in: true
+actions:
+  - id: ask
+    does: Start a chat with a question
+    example: "`chatgpt`, space, your question"
+    enter: Opens a new chat with the question filled in
+    status: shipped
+  - id: ask-with-screenshot
+    does: Ask about what is on screen
+    example: "`chatgpt`, space, `what is this?`, then ↓"
+    enter: Opens a new chat with a screenshot of your screen attached
+    needs: Screen recording permission
+    status: shipped
+  - id: place
+    does: Go to a chat or project by name
+    example: "`chatgpt`, space, a few letters of its name"
+    enter: Opens a chat that is in the app's sidebar in the app; older chats and projects open in the browser
+    needs: Accessibility permission to open a chat in the app
+    status: shipped
+  - id: website
+    does: Do the same on chatgpt.com
+    example: "`chatgpt` (the website result), space, a name or a question"
+    enter: Opens the chat, project or new chat in your browser
+    status: shipped

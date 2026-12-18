@@ -20,6 +20,7 @@ Press ⌥ Space, say what you want, press Enter.
 - It learns what you mean. If `c` is Chrome for you, `c` stays Chrome. If you use Teams in the browser, `teams` opens it there.
 
 See everything it does, and what it reads on your Mac, in [What Naturally can do](docs/what-naturally-can-do.md).
+The tools it works with, one file each, are in [integrations](integrations/); the page [What Naturally works with](docs/integrations.md) is generated from them.
 
 ## Status
 
