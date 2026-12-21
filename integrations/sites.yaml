@@ -1,17 +1,22 @@
 # Websites Naturally knows by name. `type` lists what you can type for each.
+# `search` is where a search on that site goes: type the site's word, a space, and what you are looking for
+# ("youtube lofi beats"). {query} stands for the words.
 sites:
   - name: Google
     address: https://www.google.com
     type: [google]
+    search: https://www.google.com/search?q={query}
   - name: Gmail
     address: https://mail.google.com
     type: [gmail, mail]
+    search: https://mail.google.com/mail/u/0/#search/{query}
   - name: Calendar
     address: https://calendar.google.com
     type: [calendar]
   - name: Drive
     address: https://drive.google.com
     type: [drive]
+    search: https://drive.google.com/drive/search?q={query}
   - name: Docs
     address: https://docs.google.com
     type: [docs]
@@ -24,12 +29,15 @@ sites:
   - name: Maps
     address: https://maps.google.com
     type: [maps]
+    search: https://www.google.com/maps/search/{query}
   - name: YouTube
     address: https://www.youtube.com
     type: [youtube]
+    search: https://www.youtube.com/results?search_query={query}
   - name: GitHub
     address: https://github.com
     type: [github]
+    search: https://github.com/search?q={query}
   - name: Linear
     address: https://linear.app
     type: [linear]
@@ -45,21 +53,35 @@ sites:
   - name: LinkedIn
     address: https://www.linkedin.com
     type: [linkedin]
+    search: https://www.linkedin.com/search/results/all/?keywords={query}
   - name: Twitter
     address: https://x.com
     type: [twitter, x]
+    search: https://x.com/search?q={query}
   - name: Substack
     address: https://substack.com
     type: [substack]
+    search: https://substack.com/search/{query}
   - name: Medium
     address: https://medium.com
     type: [medium]
+    search: https://medium.com/search?q={query}
   - name: Figma
     address: https://www.figma.com
     type: [figma]
   - name: Amazon
     address: https://www.amazon.com
     type: [amazon]
+    search: https://www.amazon.com/s?k={query}
   - name: Wikipedia
     address: https://www.wikipedia.org
-    type: [wikipedia]
+    type: [wikipedia, wiki]
+    search: https://en.wikipedia.org/w/index.php?search={query}
+  - name: Reddit
+    address: https://www.reddit.com
+    type: [reddit]
+    search: https://www.reddit.com/search/?q={query}
+  - name: Translate
+    address: https://translate.google.com
+    type: [translate]
+    search: https://translate.google.com/?sl=auto&text={query}
