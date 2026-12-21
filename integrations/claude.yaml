@@ -1,0 +1,28 @@
+id: claude
+tool: Claude
+apps: [Claude]
+after_space: a chat, a project, or a question
+built_in: true
+actions:
+  - id: ask
+    does: Start a chat with a question
+    example: "`claude`, space, your question"
+    enter: Opens a new chat with the question filled in
+    status: shipped
+  - id: ask-with-screenshot
+    does: Ask about what is on screen
+    example: "`claude`, space, `what is this?`, then ↓"
+    enter: Opens a new chat with a screenshot of your screen attached
+    needs: Screen recording permission
+    status: shipped
+  - id: place
+    does: Go to a chat or project by name
+    example: "`claude`, space, a few letters of its name"
+    enter: Opens that chat or project in the Claude app, in its open tab, or in the browser
+    needs: Accessibility permission for the app's list; browser history for chats on the web
+    status: shipped
+  - id: website
+    does: Do the same on claude.ai
+    example: "`claude` (the website result), space, a name or a question"
+    enter: Opens the chat, project or new chat in your browser
+    status: shipped

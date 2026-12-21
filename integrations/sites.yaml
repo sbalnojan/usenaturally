@@ -1,0 +1,65 @@
+# Websites Naturally knows by name. `type` lists what you can type for each.
+sites:
+  - name: Google
+    address: https://www.google.com
+    type: [google]
+  - name: Gmail
+    address: https://mail.google.com
+    type: [gmail, mail]
+  - name: Calendar
+    address: https://calendar.google.com
+    type: [calendar]
+  - name: Drive
+    address: https://drive.google.com
+    type: [drive]
+  - name: Docs
+    address: https://docs.google.com
+    type: [docs]
+  - name: Sheets
+    address: https://sheets.google.com
+    type: [sheets]
+  - name: Slides
+    address: https://slides.google.com
+    type: [slides]
+  - name: Maps
+    address: https://maps.google.com
+    type: [maps]
+  - name: YouTube
+    address: https://www.youtube.com
+    type: [youtube]
+  - name: GitHub
+    address: https://github.com
+    type: [github]
+  - name: Linear
+    address: https://linear.app
+    type: [linear]
+  - name: Notion
+    address: https://www.notion.so
+    type: [notion]
+  - name: ChatGPT
+    address: https://chatgpt.com
+    type: [chatgpt]
+  - name: Claude
+    address: https://claude.ai
+    type: [claude]
+  - name: LinkedIn
+    address: https://www.linkedin.com
+    type: [linkedin]
+  - name: Twitter
+    address: https://x.com
+    type: [twitter, x]
+  - name: Substack
+    address: https://substack.com
+    type: [substack]
+  - name: Medium
+    address: https://medium.com
+    type: [medium]
+  - name: Figma
+    address: https://www.figma.com
+    type: [figma]
+  - name: Amazon
+    address: https://www.amazon.com
+    type: [amazon]
+  - name: Wikipedia
+    address: https://www.wikipedia.org
+    type: [wikipedia]
