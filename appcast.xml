@@ -3,15 +3,15 @@
   <channel>
     <title>Naturally</title>
     <item>
-      <title>Naturally 0.3.0</title>
-      <link>https://github.com/sbalnojan/usenaturally/releases/tag/v0.3.0</link>
-      <sparkle:version>0.3.0</sparkle:version>
-      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <title>Naturally 0.3.1</title>
+      <link>https://github.com/sbalnojan/usenaturally/releases/tag/v0.3.1</link>
+      <sparkle:version>0.3.1</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/sbalnojan/usenaturally/releases/tag/v0.3.0</sparkle:releaseNotesLink>
-      <pubDate>Mon, 21 Dec 2026 07:10:51 +0000</pubDate>
-      <enclosure url="https://github.com/sbalnojan/usenaturally/releases/download/v0.3.0/Naturally-0.3.0.zip"
-                 sparkle:edSignature="7IwDNCQCD+Bq3nEEcdenfo1+V5AHS4DR7lHToZEvggQJNT6gx/Rs3vjrSTc7aJgK3wXGABTm0WqlegbQG6yeDQ==" length="75707340" type="application/octet-stream" />
+      <sparkle:releaseNotesLink>https://github.com/sbalnojan/usenaturally/releases/tag/v0.3.1</sparkle:releaseNotesLink>
+      <pubDate>Mon, 21 Dec 2026 07:48:06 +0000</pubDate>
+      <enclosure url="https://github.com/sbalnojan/usenaturally/releases/download/v0.3.1/Naturally-0.3.1.zip"
+                 sparkle:edSignature="YfKCqic8H5HhDepgBB3E5K5IzvOgq420DL27/2MRP5zRJ49641ijKhtQDnVadjo3Zn5TSBr2V85B4i1N4apzBA==" length="75710420" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
