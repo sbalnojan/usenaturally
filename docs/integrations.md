@@ -37,18 +37,18 @@ Google Chrome, Safari, Arc, Firefox, Brave Browser, Microsoft Edge.
 
 | To | You type | What happens | Needs | Status |
 |---|---|---|---|---|
-| Open today's note | `daily note`, or `obsidian`, space, `daily` | Open today’s daily note in Obsidian | Obsidian's Daily notes plugin switched on | next |
-| Go to a note by name | `obsidian`, space, part of a note's name | Open your note “…” in Obsidian |  | next |
-| Search inside your notes | `obsidian`, space, any words, then ↓ to Search | Search your notes for “…” in Obsidian |  | next |
-| Create a note | `obsidian`, space, a new name, then ↓ to New note | Create the note “…” in Obsidian |  | next |
+| Open today's note | `daily note`, or `obsidian`, space, `daily` | Open today’s daily note in Obsidian | Obsidian's Daily notes plugin switched on | shipped |
+| Go to a note by name | `obsidian`, space, part of a note's name | Open your note “…” in Obsidian |  | shipped |
+| Search inside your notes | `obsidian`, space, any words, then ↓ to Search | Search your notes for “…” in Obsidian |  | shipped |
+| Create a note | `obsidian`, space, a new name, then ↓ to New note | Create the note “…” in Obsidian |  | shipped |
 
 ## Terminal
 
 | To | You type | What happens | Needs | Status |
 |---|---|---|---|---|
-| Run a command | `terminal`, space, `git pull`. Or just `git pull` | Run “…” in a new Terminal window | Permission to control Terminal (macOS asks once) | next |
-| Run a command where you left off | `terminal`, space, a command, then ↓ | Run “…” in the open Terminal window, or in a new one when that is busy |  | next |
-| Run what you copied | copy a command, then `terminal`, space, ⌘V, Enter | Run “…” in a new Terminal window | To skip ⌘V, allow Naturally to read the clipboard (System Settings, Privacy & Security) | next |
+| Run a command | `terminal`, space, `git pull`. Or just `git pull` | Run “…” in a new Terminal window | Permission to control Terminal (macOS asks once) | shipped |
+| Run a command where you left off | `terminal`, space, a command, then ↓ | Run “…” in the open Terminal window, or in a new one when that is busy |  | shipped |
+| Run what you copied | copy a command, then `terminal`, space, ⌘V, Enter | Run “…” in a new Terminal window | To skip ⌘V, allow Naturally to read the clipboard (System Settings, Privacy & Security) | shipped |
 
 ## Websites known by name
 
