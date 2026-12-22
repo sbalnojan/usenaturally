@@ -1,0 +1,42 @@
+id: terminal
+tool: Terminal
+apps: [Terminal]
+after_space: a command to run
+symbol: terminal
+# `command` is typed into Terminal and run there, exactly as it is shown. Nothing runs before you press Enter.
+actions:
+  - id: run
+    does: Run a command
+    title: Run in a new window
+    enter: Run “{text}” in a new Terminal window
+    example: "`terminal`, space, `git pull`. Or just `git pull`"
+    command: "{text}"
+    window: new
+    main: true
+    creates: true
+    last: true
+    needs: Permission to control Terminal (macOS asks once)
+    symbol: terminal
+    status: shipped
+  - id: run-here
+    does: Run a command where you left off
+    title: Run in the open window
+    enter: Run “{text}” in the open Terminal window, or in a new one when that is busy
+    example: "`terminal`, space, a command, then ↓"
+    command: "{text}"
+    window: open
+    creates: true
+    last: true
+    symbol: macwindow
+    status: shipped
+  - id: copied
+    does: Run what you copied
+    title: "{text}"
+    enter: Run “{text}” in a new Terminal window
+    example: "copy a command, then `terminal`, space, ⌘V, Enter"
+    needs: To skip ⌘V, allow Naturally to read the clipboard (System Settings, Privacy & Security)
+    command: "{text}"
+    window: new
+    creates: true
+    symbol: doc.on.clipboard
+    status: shipped
