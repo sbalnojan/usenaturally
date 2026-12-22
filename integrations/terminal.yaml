@@ -17,7 +17,7 @@ actions:
     last: true
     needs: Permission to control Terminal (macOS asks once)
     symbol: terminal
-    status: next
+    status: shipped
   - id: run-here
     does: Run a command where you left off
     title: Run in the open window
@@ -28,7 +28,7 @@ actions:
     creates: true
     last: true
     symbol: macwindow
-    status: next
+    status: shipped
   - id: copied
     does: Run what you copied
     title: "{text}"
@@ -39,4 +39,4 @@ actions:
     window: new
     creates: true
     symbol: doc.on.clipboard
-    status: next
+    status: shipped

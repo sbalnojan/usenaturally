@@ -13,7 +13,7 @@ actions:
     needs: Obsidian's Daily notes plugin switched on
     creates: true
     symbol: calendar
-    status: next
+    status: shipped
   - id: note
     does: Go to a note by name
     title: "{title}"
@@ -21,7 +21,7 @@ actions:
     example: "`obsidian`, space, part of a note's name"
     link: "obsidian://open?path={path}"
     symbol: doc.text
-    status: next
+    status: shipped
   - id: search
     does: Search inside your notes
     title: Search Obsidian for “{text}”
@@ -30,7 +30,7 @@ actions:
     link: "obsidian://search?vault={vault}&query={text}"
     last: true
     symbol: magnifyingglass
-    status: next
+    status: shipped
   - id: new
     does: Create a note
     title: New note “{text}”
@@ -40,4 +40,4 @@ actions:
     creates: true
     last: true
     symbol: square.and.pencil
-    status: next
+    status: shipped
